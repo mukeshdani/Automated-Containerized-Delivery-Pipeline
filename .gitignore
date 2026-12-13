@@ -6,9 +6,7 @@ __pycache__/
 *$py.class
 *.so
 .Python
-env/
 venv/
-ENV/
 .venv/
 *.egg-info/
 .installed.cfg
@@ -37,7 +35,7 @@ dist/
 # ==========================================
 # Environment Variables & Secrets
 # ==========================================
-.env
+
 .env.local
 .env.development.local
 .env.test.local
